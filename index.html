@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0D12">
+    <title>Chato Fitness</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>CHATO FITNESS</h1>
+        <p>Supera tu mejor versión</p>
+    </header>
+
+    <main id="app">
+        <section id="inicio">
+            <h2>Mi perfil</h2>
+            <p>Tu aventura comienza aquí.</p>
+        </section>
+
+        <section id="entrenar" hidden>
+            <h2>Entrenamiento</h2>
+        </section>
+
+        <section id="progreso" hidden>
+            <h2>Mi progreso</h2>
+        </section>
+
+        <section id="insignias" hidden>
+            <h2>Mis insignias</h2>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <button data-page="inicio">Inicio</button>
+        <button data-page="entrenar">Entrenar</button>
+        <button data-page="progreso">Progreso</button>
+        <button data-page="insignias">Insignias</button>
+    </nav>
+
+    <script src="app.js"></script>
+</body>
+</html>
